@@ -1,0 +1,35 @@
+body {
+    background-color: lightgray;
+    text-align: center;
+}
+
+#main-wrapper {
+    background-color: white;
+    width: 350px;
+    margin: 50px auto; 
+    padding: 20px;
+    border: 1px solid black;
+}
+
+fieldset {
+    margin-bottom: 15px;
+    text-align: left; 
+}
+
+
+ input, select {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.button-group {
+    margin-top: 10px;
+}
+
+#navigate_btn{
+    background-color: rgb(110, 110, 110);
+    height: 80px;
+    width: 200px;
+    border-radius: 10px;
+    font-size: 20px;
+}

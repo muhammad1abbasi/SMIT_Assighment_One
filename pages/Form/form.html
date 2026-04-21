@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="form.css">
+    <title>Form</title>
+</head>
+<body>
+    <div id="main-wrapper">
+        <div id="form-container">
+            <h1>Sign Up Form</h1>
+            <form action="/submit-path" method="post">
+                <fieldset>
+                    <Legend>Personal Details</Legend>
+                    <label>First Name:</label>
+                    <input type="text" name="fname" placeholder="enter your name" required><br>
+
+                    <label>Email:</label>
+                    <input type="email" name="email" placeholder="enter your email" ><br>
+
+                    <label>Password:</label>
+                    <input type="password" name="pass" placeholder="enter your password">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Selections</legend>
+                    <p>Gender:</p>
+                    <input type="radio" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <p>interests:</p>
+                    <input type="checkbox" name="interest" value="coding" >
+                    <label for="coding">Coding</label>
+                    <input type="checkbox" name="interest" value="gaming">
+                    <label for="gaming">Gaming</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>System Info</legend>
+                    <label>City</label>
+                    <select name="city" >
+                        <option value="Karachi">Karachi</option>
+                        <option value="Lahore">Lahore</option>
+                        <option value="IslamAbad">IslamAbad</option>
+                    </select><br>
+
+                    <label> Date of Birth</label>
+                    <input type="date" name="birthDay">
+                </fieldset>
+
+                <fieldset>
+                    <legend>File Upload</legend>
+                    <label>Select your profile picture:</label>
+                    <input type="file" name="userfile">
+                </fieldset>
+
+                <div class="button-group">
+                    <button type="submit">
+                        Sign In
+                    </button>
+                    <button type="reset">
+                        Reset
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+<div id="navigation-container">
+   
+<a href="../../index.html"><Button id="navigate_btn">Home Page</Button></a>
+</div>
+</body>
+</html>

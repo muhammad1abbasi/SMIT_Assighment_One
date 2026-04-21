@@ -1,0 +1,28 @@
+#table-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+
+h1{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+#navigation-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#navigate_btn{
+    background-color: rgb(110, 110, 110);
+    height: 80px;
+    width: 200px;
+    border-radius: 10px;
+    font-size: 20px;
+}
